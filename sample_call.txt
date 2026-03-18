@@ -1,0 +1,2 @@
+
+python3 compare_cloud_storage.py --region us-east --class standard --size 500

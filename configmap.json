@@ -1,0 +1,63 @@
+{   "standard_schema": {
+    "regions": {
+      "us-east": {
+        "description": "US East Coast (Virginia area)",
+        "providers": {
+          "aws": "us-east-1",
+          "azure": "eastus",
+          "gcp": "us-east1"
+        }
+      },
+      "us-west": {
+        "description": "US West Coast (Oregon/California area)",
+        "providers": {
+          "aws": "us-west-2",
+          "azure": "westus2",
+          "gcp": "us-west1"
+        }
+      },
+      "europe": {
+        "description": "Europe (Ireland / Netherlands area)",
+        "providers": {
+          "aws": "eu-west-1",
+          "azure": "northeurope",
+          "gcp": "europe-west1"
+        }
+      },
+      "asia-pacific": {
+        "description": "Asia Pacific (Tokyo area)",
+        "providers": {
+          "aws": "ap-northeast-1",
+          "azure": "japaneast",
+          "gcp": "asia-northeast1"
+        }
+      }
+    },
+    "storage_classes": {
+      "standard": {
+        "description": "High availability / hot storage tier for frequently accessed data",
+        "providers": {
+          "aws": "STANDARD",
+          "azure": "Hot",
+          "gcp": "Standard"
+        }
+      },
+      "infrequent_access": {
+        "description": "Lower cost, slower access storage tier for infrequently accessed data",
+        "providers": {
+          "aws": "STANDARD_IA",
+          "azure": "Cool",
+          "gcp": "Nearline"
+        }
+      },
+      "archive": {
+        "description": "Lowest cost, long-term archival storage tier",
+        "providers": {
+          "aws": "GLACIER",
+          "azure": "Archive",
+          "gcp": "Coldline"
+        }
+      }
+    }
+  }
+}
